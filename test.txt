@@ -1,0 +1,6 @@
+<<<<<<< HEAD
+hello devops 
+chgnages 
+=======
+SVGU
+>>>>>>> 527f3119312d9ae51b0af3e895bce049606ac409
